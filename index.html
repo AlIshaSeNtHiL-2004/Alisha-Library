@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Silent Shelf
+</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: linear-gradient(to right, #1e1e2f, #2b2b45);
+  color: #fff;
+}
+
+/* Header */
+header {
+  background: rgba(0,0,0,0.4);
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+header p {
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* Search bar */
+.search-box {
+  text-align: center;
+  margin: 30px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+/* Library shelf */
+.library {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+/* Book card */
+.book {
+  background: linear-gradient(135deg, #8b5a2b, #5a3a1b);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.book:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+}
+
+.book h3 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.book p {
+  font-size: 14px;
+  color: #f1f1f1;
+}
+
+.book a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #ffd369;
+  color: #000;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.book a:hover {
+  background: #ffb703;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  font-size: 14px;
+  color: #bbb;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>The Silent Shelf</h1>
+  <p>A quiet place for knowledge & learning</p>
+</header>
+
+<div class="search-box">
+  <input type="text" placeholder="🔍 Search books...">
+</div>
+
+<section class="library">
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Atomic Habits</h3>
+    <p>Author: James Clear</p>
+    <p>Genre: Self-Improvement</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Rich Dad Poor Dad</h3>
+    <p>Author: Robert T. Kiyosaki</p>
+    <p>Genre: Finance/Success</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The 7 Habits of Highly Effective People</h3>
+    <p>Author: Stephen R. Covey</p>
+    <p>Genre: Self-Improvement</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Think and Grow Rich</h3>
+    <p>Author: Napoleon Hill</p>
+    <p>Genre: Success/Finance</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Power of Habit</h3>
+    <p>Author: Charles Duhigg</p>
+    <p>Genre: Psychology/Behavior</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Mindset</h3>
+    <p>Author: Carol S. Dweck</p>
+    <p>Genre: Psychology</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Grit</h3>
+    <p>Author: Angela Duckworth</p>
+    <p>Genre: Motivation</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Deep Work</h3>
+    <p>Author: Cal Newport</p>
+    <p>Genre: Productivity</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Subtle Art of Not Giving a F*ck</h3>
+    <p>Author: Mark Manson</p>
+    <p>Genre: Self-Help</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Outliers</h3>
+    <p>Author: Malcolm Gladwell</p>
+    <p>Genre: Success/Behavior</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The 48 Laws of Power</h3>
+    <p>Author: Robert Greene</p>
+    <p>Genre: Strategy/Power</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>How to Win Friends & Influence People</h3>
+    <p>Author: Dale Carnegie</p>
+    <p>Genre: Communication</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Principles</h3>
+    <p>Author: Ray Dalio</p>
+    <p>Genre: Business/Strategy</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Tools of Titans</h3>
+    <p>Author: Tim Ferriss</p>
+    <p>Genre: Productivity/Entrepreneurship</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Art of Thinking Clearly</h3>
+    <p>Author: Rolf Dobelli</p>
+    <p>Genre: Decision Making</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The 5 AM Club</h3>
+    <p>Author: Robin Sharma</p>
+    <p>Genre: Motivation</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Miracle Morning</h3>
+    <p>Author: Hal Elrod</p>
+    <p>Genre: Self-Improvement</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Drive: The Surprising Truth About What Motivates Us</h3>
+    <p>Author: Daniel H. Pink</p>
+    <p>Genre: Motivation</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Awaken the Giant Within</h3>
+    <p>Author: Anthony Robbins</p>
+    <p>Genre: Self-Help</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Magic of Thinking Big</h3>
+    <p>Author: David J. Schwartz</p>
+    <p>Genre: Motivation</p>
+    <p>Status: To Read</p>
+  </div>
+   <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Flow: The Psychology of Optimal Experience</h3>
+    <p>Author: Mihaly Csikszentmihalyi</p>
+    <p>Genre: Psychology</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Thinking Like a Lawyer</h3>
+    <p>Author: Fred R. Shapiro</p>
+    <p>Genre: Critical Thinking</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The One Thing</h3>
+    <p>Author: Gary Keller</p>
+    <p>Genre: Productivity</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Essentialism: The Disciplined Pursuit of Less</h3>
+    <p>Author: Greg McKeown</p>
+    <p>Genre: Productivity</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Your Money or Your Life</h3>
+    <p>Author: Vicki Robin & Joe Dominguez</p>
+    <p>Genre: Finance</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Richest Man in Babylon</h3>
+    <p>Author: George S. Clason</p>
+    <p>Genre: Finance</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>Man's Search for Meaning</h3>
+    <p>Author: Viktor E. Frankl</p>
+    <p>Genre: Psychology/Motivation</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Knowledge & Self-Improvement</h4>
+    <h3>The Courage to Be Disliked</h3>
+    <p>Author: Ichiro Kishimi & Fumitake Koga</p>
+    <p>Genre: Self-Help</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Maus</h3>
+    <p>Author: Art Spiegelman</p>
+    <p>Genre: Graphic Novel/Historical</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>The Sandman</h3>
+    <p>Author: Neil Gaiman</p>
+    <p>Genre: Fantasy/Graphic Novel</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Batman: The Killing Joke</h3>
+    <p>Author: Alan Moore</p>
+    <p>Genre: Comics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Watchmen</h3>
+    <p>Author: Alan Moore & Dave Gibbons</p>
+    <p>Genre: Comics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Persepolis</h3>
+    <p>Author: Marjane Satrapi</p>
+    <p>Genre: Graphic Novel/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Tintin Series</h3>
+    <p>Author: Hergé</p>
+    <p>Genre: Adventure/Comics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Akira</h3>
+    <p>Author: Katsuhiro Otomo</p>
+    <p>Genre: Manga/Science Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Spider-Man: Blue</h3>
+    <p>Author: Jeph Loeb & Tim Sale</p>
+    <p>Genre: Comics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>V for Vendetta</h3>
+    <p>Author: Alan Moore</p>
+    <p>Genre: Comics/Dystopian</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>One Piece</h3>
+    <p>Author: Eiichiro Oda</p>
+    <p>Genre: Manga/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Calvin and Hobbes</h3>
+    <p>Author: Bill Watterson</p>
+    <p>Genre: Comics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Garfield</h3>
+    <p>Author: Jim Davis</p>
+    <p>Genre: Comics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Naruto</h3>
+    <p>Author: Masashi Kishimoto</p>
+    <p>Genre: Manga/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Bleach</h3>
+    <p>Author: Tite Kubo</p>
+    <p>Genre: Manga/Action</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Fullmetal Alchemist</h3>
+    <p>Author: Hiromu Arakawa</p>
+    <p>Genre: Manga/Fantasy</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Death Note</h3>
+    <p>Author: Tsugumi Ohba & Takeshi Obata</p>
+    <p>Genre: Manga/Thriller</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>One Punch Man</h3>
+    <p>Author: ONE & Yusuke Murata</p>
+    <p>Genre: Manga/Action</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Dragon Ball Series</h3>
+    <p>Author: Akira Toriyama</p>
+    <p>Genre: Manga/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>Attack on Titan</h3>
+    <p>Author: Hajime Isayama</p>
+    <p>Genre: Manga/Action</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Comics / Graphic Novels</h4>
+    <h3>My Hero Academia</h3>
+    <p>Author: Kōhei Horikoshi</p>
+    <p>Genre: Manga/Action</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>To Kill a Mockingbird</h3>
+    <p>Author: Harper Lee</p>
+    <p>Genre: Classic/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Alchemist</h3>
+    <p>Author: Paulo Coelho</p>
+    <p>Genre: Inspirational/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Kite Runner</h3>
+    <p>Author: Khaled Hosseini</p>
+    <p>Genre: Drama/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Life of Pi</h3>
+    <p>Author: Yann Martel</p>
+    <p>Genre: Adventure/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Little Prince</h3>
+    <p>Author: Antoine de Saint-Exupéry</p>
+    <p>Genre: Children/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Harry Potter Series</h3>
+    <p>Author: J.K. Rowling</p>
+    <p>Genre: Fantasy</p>
+    <p>Status: To Read</p>
+  </div>
+<div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>It</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Shining</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Dracula</h3>
+    <p>Author: Bram Stoker</p>
+    <p>Genre: Classic Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Frankenstein</h3>
+    <p>Author: Mary Shelley</p>
+    <p>Genre: Classic Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Bird Box</h3>
+    <p>Author: Josh Malerman</p>
+    <p>Genre: Thriller</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Haunting of Hill House</h3>
+    <p>Author: Shirley Jackson</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Pet Sematary</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>House of Leaves</h3>
+    <p>Author: Mark Z. Danielewski</p>
+    <p>Genre: Horror/Experimental</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Misery</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Thriller</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Silence of the Lambs</h3>
+    <p>Author: Thomas Harris</p>
+    <p>Genre: Thriller</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Exorcist</h3>
+    <p>Author: William Peter Blatty</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Carrie</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Salem's Lot</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Stand</h3>
+    <p>Author: Stephen King</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Woman in Black</h3>
+    <p>Author: Susan Hill</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Something Wicked This Way Comes</h3>
+    <p>Author: Ray Bradbury</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>Hell House</h3>
+    <p>Author: Richard Matheson</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>The Girl Next Door</h3>
+    <p>Author: Jack Ketchum</p>
+    <p>Genre: Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>World War Z</h3>
+    <p>Author: Max Brooks</p>
+    <p>Genre: Apocalyptic/Horror</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Horror / Thriller</h4>
+    <h3>I Am Legend</h3>
+    <p>Author: Richard Matheson</p>
+    <p>Genre: Horror/Science Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+  
+<div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Da Vinci Code</h3>
+    <p>Author: Dan Brown</p>
+    <p>Genre: Thriller/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Angels & Demons</h3>
+    <p>Author: Dan Brown</p>
+    <p>Genre: Thriller/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Inferno</h3>
+    <p>Author: Dan Brown</p>
+    <p>Genre: Thriller/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Deception Point</h3>
+    <p>Author: Dan Brown</p>
+    <p>Genre: Thriller/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Girl with the Dragon Tattoo</h3>
+    <p>Author: Stieg Larsson</p>
+    <p>Genre: Mystery/Thriller</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Gone Girl</h3>
+    <p>Author: Gillian Flynn</p>
+    <p>Genre: Thriller/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Big Little Lies</h3>
+    <p>Author: Liane Moriarty</p>
+    <p>Genre: Drama/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Secret Garden</h3>
+    <p>Author: Frances Hodgson Burnett</p>
+    <p>Genre: Children/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Alice's Adventures in Wonderland</h3>
+    <p>Author: Lewis Carroll</p>
+    <p>Genre: Children/Fiction</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>The Hunger Games</h3>
+    <p>Author: Suzanne Collins</p>
+    <p>Genre: Dystopian/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Catching Fire</h3>
+    <p>Author: Suzanne Collins</p>
+    <p>Genre: Dystopian/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Mockingjay</h3>
+    <p>Author: Suzanne Collins</p>
+    <p>Genre: Dystopian/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Divergent</h3>
+    <p>Author: Veronica Roth</p>
+    <p>Genre: Dystopian/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Insurgent</h3>
+    <p>Author: Veronica Roth</p>
+    <p>Genre: Dystopian/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Story / Fiction</h4>
+    <h3>Allegiant</h3>
+    <p>Author: Veronica Roth</p>
+    <p>Genre: Dystopian/Adventure</p>
+    <p>Status: To Read</p>
+  </div>
+   <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Sapiens: A Brief History of Humankind</h3>
+    <p>Author: Yuval Noah Harari</p>
+    <p>Genre: History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Guns, Germs, and Steel</h3>
+    <p>Author: Jared Diamond</p>
+    <p>Genre: History/Anthropology</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>The Silk Roads</h3>
+    <p>Author: Peter Frankopan</p>
+    <p>Genre: World History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>A People’s History of the United States</h3>
+    <p>Author: Howard Zinn</p>
+    <p>Genre: History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Team of Rivals</h3>
+    <p>Author: Doris Kearns Goodwin</p>
+    <p>Genre: Biographical/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>The Diary of Anne Frank</h3>
+    <p>Author: Anne Frank</p>
+    <p>Genre: Memoir/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>The Wright Brothers</h3>
+    <p>Author: David McCullough</p>
+    <p>Genre: Biography/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Alexander Hamilton</h3>
+    <p>Author: Ron Chernow</p>
+    <p>Genre: Biography/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>The Crusades</h3>
+    <p>Author: Thomas Asbridge</p>
+    <p>Genre: History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>The Rise and Fall of the Third Reich</h3>
+    <p>Author: William L. Shirer</p>
+    <p>Genre: History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Steve Jobs</h3>
+    <p>Author: Walter Isaacson</p>
+    <p>Genre: Biography/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Elon Musk</h3>
+    <p>Author: Ashlee Vance</p>
+    <p>Genre: Biography/Business</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Historical</h4>
+    <h3>Leonardo da Vinci</h3>
+    <p>Author: Walter Isaacson</p>
+    <p>Genre: Biography/History</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <!-- Literature / Classics -->
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>1984</h3>
+    <p>Author: George Orwell</p>
+    <p>Genre: Dystopian/Classics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Animal Farm</h3>
+    <p>Author: George Orwell</p>
+    <p>Genre: Satire/Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>The Great Gatsby</h3>
+    <p>Author: F. Scott Fitzgerald</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Moby Dick</h3>
+    <p>Author: Herman Melville</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Crime and Punishment</h3>
+    <p>Author: Fyodor Dostoevsky</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Les Misérables</h3>
+    <p>Author: Victor Hugo</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>War and Peace</h3>
+    <p>Author: Leo Tolstoy</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Jane Eyre</h3>
+    <p>Author: Charlotte Brontë</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Wuthering Heights</h3>
+    <p>Author: Emily Brontë</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>The Odyssey</h3>
+    <p>Author: Homer</p>
+    <p>Genre: Epic/Classics</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>The Catcher in the Rye</h3>
+    <p>Author: J.D. Salinger</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Brave New World</h3>
+    <p>Author: Aldous Huxley</p>
+    <p>Genre: Dystopian/Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Fahrenheit 451</h3>
+    <p>Author: Ray Bradbury</p>
+    <p>Genre: Dystopian/Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>The Brothers Karamazov</h3>
+    <p>Author: Fyodor Dostoevsky</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Anna Karenina</h3>
+    <p>Author: Leo Tolstoy</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Don Quixote</h3>
+    <p>Author: Miguel de Cervantes</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Great Expectations</h3>
+    <p>Author: Charles Dickens</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>Oliver Twist</h3>
+    <p>Author: Charles Dickens</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>A Tale of Two Cities</h3>
+    <p>Author: Charles Dickens</p>
+    <p>Genre: Classic</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Literature / Classics</h4>
+    <h3>The Divine Comedy</h3>
+    <p>Author: Dante Alighieri</p>
+    <p>Genre: Classic/Poetry</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <!-- Mind-Stimulating / Strategy -->
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>Start with Why</h3>
+    <p>Author: Simon Sinek</p>
+    <p>Genre: Leadership/Strategy</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>Leaders Eat Last</h3>
+    <p>Author: Simon Sinek</p>
+    <p>Genre: Leadership/Management</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>The Lean Six Sigma Pocket Toolbook</h3>
+    <p>Author: Michael L. George</p>
+    <p>Genre: Strategy/Productivity</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>Drive</h3>
+    <p>Author: Daniel H. Pink</p>
+    <p>Genre: Motivation</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>Influence: The Psychology of Persuasion</h3>
+    <p>Author: Robert B. Cialdini</p>
+    <p>Genre: Psychology/Marketing</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>Pre-Suasion</h3>
+    <p>Author: Robert B. Cialdini</p>
+    <p>Genre: Psychology/Marketing</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>The Decision Book</h3>
+    <p>Author: Mikael Krogerus & Roman Tschäppeler</p>
+    <p>Genre: Psychology/Decision Making</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>The Personal MBA</h3>
+    <p>Author: Josh Kaufman</p>
+    <p>Genre: Business/Strategy</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>The Innovator's Dilemma</h3>
+    <p>Author: Clayton M. Christensen</p>
+    <p>Genre: Innovation/Strategy</p>
+    <p>Status: To Read</p>
+  </div>
+
+  <div class="book">
+    <h4>Category: Mind-Stimulating / Strategy</h4>
+    <h3>The Innovator's Solution</h3>
+    <p>Author: Clayton M. Christensen</p>
+    <p>Genre: Innovation/Strategy</p>
+    <p>Status: To Read</p>
+  </div>
+</section>
+
+
+<footer>
+  © 2026 | The Silnet Shelf
+</footer>
+
+</body>
+</html>
